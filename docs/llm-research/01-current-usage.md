@@ -8,7 +8,7 @@ Current AI Usage & Architecture Audit (01-current-usage.md)
 • Repo root: /workspaces/Ai_Mentor/Ai_Mentor
 • Branch: research/lightweight-llm-from-2c
 • Commit: 2c539ccc2654af4c7b6b008bc59cd0f4e5474d1f
-• Python environment: GitHub Actions CI runs on Python 3.11 (.github/workflows/ci.yml:286), while my current Codespace is running Python 3.14.2 (/home/codespace/.python/current/bin/python3). Transformers 5.x requires Python 3.11+ (tested on Python 3.11+ and PyTorch 2.6+), so there isn't an obvious version conflict on paper, though I'm treating Python 3.11 as my reference baseline to stay aligned with CI.
+• CI uses Python 3.11, my Codespace runs Python 3.14.2. Hugging Face documents Transformers 5.x as requiring Python 3.11 or newer, so 3.14 is within the stated range, but I treat 3.11 as the reference version to match CI. No installation test has been run yet
 
 2. Files Inspected & How They Were Checked
 
@@ -46,9 +46,9 @@ Code explanation
 Summary
 	api/v1/endpoints/summary.py:10-12	generate_summary()	provider_manager.generate_summary(data)
 Quiz
-	api/v1/endpoints/quiz.py	quiz endpoint	provider_manager.generate_quiz(data)
+	api/v1/endpoints/quiz.py:9    generate_quiz()    provider_manager.generate_quiz(data)
 Flashcards
-	api/v1/endpoints/flashcards.py	flashcards endpoint	provider_manager.generate_flashcards(data)
+	api/v1/endpoints/flashcards.py:9    generate_flashcards()    provider_manager.generate_flashcards(data)
 Assistant chat
 	api/v1/endpoints/assistant.py:15-16	assistant_chat()	assistant_service.generate_assistant_response(data)
 
