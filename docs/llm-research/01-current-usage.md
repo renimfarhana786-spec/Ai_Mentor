@@ -8,7 +8,7 @@ Current AI Usage & Architecture Audit (01-current-usage.md)
 • Repo root: /workspaces/Ai_Mentor/Ai_Mentor
 • Branch: research/lightweight-llm-from-2c
 • Commit: 2c539ccc2654af4c7b6b008bc59cd0f4e5474d1f
-• CI uses Python 3.11, my Codespace runs Python 3.14.2. Hugging Face documents Transformers 5.x as requiring Python 3.11 or newer, so 3.14 is within the stated range, but I treat 3.11 as the reference version to match CI. No installation test has been run yet
+• CI uses Python 3.11 (.github/workflows/ci.yml:286). My Codespace runs Python 3.14.2. I will use Python 3.11 as the reference version to match CI. No installation or runtime test has been run yet.
 
 2. Files Inspected & How They Were Checked
 
